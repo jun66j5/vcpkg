@@ -9,6 +9,7 @@ vcpkg_extract_source_archive(
     ARCHIVE "${ARCHIVE}"
     PATCHES
       dependencies.diff
+      msvc-version.diff
 )
 
 # Note: custom architecture is not supported on Unix.
